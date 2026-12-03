@@ -29,6 +29,8 @@ jobs:
 
       - name: Build NeoScadi.zip
         id: package
+        env:
+          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
@@ -43,14 +45,36 @@ jobs:
               key=lambda path: path.relative_to(mods_dir).as_posix().lower(),
           ) if mods_dir.exists() else []
 
-          if not jars:
-              print("В папке mods пока нет JAR-файлов. Публикация Release пропущена.")
-              with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-                  output.write("has_mods=false\n")
-              raise SystemExit(0)
-
           output_path = Path("dist/NeoScadi.zip")
           output_path.parent.mkdir(parents=True, exist_ok=True)
+
+          if not jars:
+              # First-run bootstrap: publish the existing official pack as NeoScadi.zip.
+              # Later pushes with JARs in mods/ will replace it with a freshly built archive.
+              import shutil
+              import urllib.request
+
+              print("В mods пока нет JAR-файлов. Загружаю исходный архив для первого запуска.")
+              request = urllib.request.Request(
+                  "https://api.github.com/repos/ZeletA20-off/NeoScadiForge/releases/assets/817841877",
+                  headers={
+                      "Accept": "application/octet-stream",
+                      "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+                      "X-GitHub-Api-Version": "2022-11-28",
+                      "User-Agent": "NeoScadi-modpack-builder",
+                  },
+              )
+              with urllib.request.urlopen(request, timeout=120) as response:
+                  with output_path.open("wb") as target:
+                      shutil.copyfileobj(response, target, length=1024 * 1024)
+
+              if not zipfile.is_zipfile(output_path):
+                  raise SystemExit("Исходный файл из GitHub Release не является ZIP-архивом.")
+              print(f"Первичный архив подготовлен: {output_path.stat().st_size:,} байт")
+              with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+                  output.write("has_mods=true\\n")
+              raise SystemExit(0)
+
           with zipfile.ZipFile(output_path, "w", compression=zipfile.ZIP_STORED) as archive:
               for jar in jars:
                   relative = jar.relative_to(mods_dir).as_posix()
