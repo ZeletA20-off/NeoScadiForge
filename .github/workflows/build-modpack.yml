@@ -1,0 +1,78 @@
+name: Build and publish NeoScadi modpack
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "mods/*.jar"
+      - "mods/**/*.jar"
+      - ".github/workflows/build-modpack.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: neo-scadi-modpack-release
+  cancel-in-progress: false
+
+jobs:
+  package:
+    name: Package mods and publish latest release
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Build NeoScadi.zip
+        id: package
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import os
+          import zipfile
+          from pathlib import Path
+
+          mods_dir = Path("mods")
+          jars = sorted(
+              (path for path in mods_dir.rglob("*.jar") if path.is_file()),
+              key=lambda path: path.relative_to(mods_dir).as_posix().lower(),
+          ) if mods_dir.exists() else []
+
+          if not jars:
+              print("В папке mods пока нет JAR-файлов. Публикация Release пропущена.")
+              with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+                  output.write("has_mods=false\n")
+              raise SystemExit(0)
+
+          output_path = Path("dist/NeoScadi.zip")
+          output_path.parent.mkdir(parents=True, exist_ok=True)
+          with zipfile.ZipFile(output_path, "w", compression=zipfile.ZIP_STORED) as archive:
+              for jar in jars:
+                  relative = jar.relative_to(mods_dir).as_posix()
+                  archive.write(jar, arcname=f"mods/{relative}")
+                  print(f"Добавлен: {relative} ({jar.stat().st_size:,} байт)")
+
+          print(f"Всего модов: {len(jars)}")
+          print(f"Размер ZIP: {output_path.stat().st_size:,} байт")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write("has_mods=true\n")
+          PY
+
+      - name: Publish new latest release
+        if: steps.package.outputs.has_mods == 'true'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: modpack-${{ github.run_id }}
+          name: NeoScadi modpack — build #${{ github.run_number }}
+          body: |
+            Automatically generated NeoScadi modpack.
+            The NeoScadi.zip asset contains the JAR files from the mods/ folder on main.
+          files: dist/NeoScadi.zip
+          fail_on_unmatched_files: true
+          prerelease: false
+          make_latest: true
