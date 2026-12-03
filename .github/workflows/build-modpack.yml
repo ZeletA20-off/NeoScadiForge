@@ -72,7 +72,7 @@ jobs:
                   raise SystemExit("Исходный файл из GitHub Release не является ZIP-архивом.")
               print(f"Первичный архив подготовлен: {output_path.stat().st_size:,} байт")
               with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-                  output.write("has_mods=true\\n")
+                  output.write("has_mods=true\n")
               raise SystemExit(0)
 
           with zipfile.ZipFile(output_path, "w", compression=zipfile.ZIP_STORED) as archive:
