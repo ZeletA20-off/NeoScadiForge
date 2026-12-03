@@ -39,19 +39,19 @@
     },
     {
       "path": "copycats-3.0.9%2Bmc.1.21.1-neoforge.jar",
-      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/d1efdd8688af6603dff9425299ac4547ef56a7d5cfee757716ead7853276694e--copycats-3.0.9%252Bmc.1.21.1-neoforge.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/d1efdd8688af6603dff9425299ac4547ef56a7d5cfee757716ead7853276694e--copycats-3.0.9.2Bmc.1.21.1-neoforge.jar",
       "sha256": "d1efdd8688af6603dff9425299ac4547ef56a7d5cfee757716ead7853276694e",
       "size": 1799381
     },
     {
       "path": "Craftspeed%201.7.5%20(1.16%2B).jar",
-      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/4394d19552885be93e9d82c1cb3400d3c01ae020c087bace1d443060c3176613--Craftspeed%25201.7.5%2520%281.16%252B%29.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/4394d19552885be93e9d82c1cb3400d3c01ae020c087bace1d443060c3176613--Craftspeed.201.7.5.20.1.16.2B.jar",
       "sha256": "4394d19552885be93e9d82c1cb3400d3c01ae020c087bace1d443060c3176613",
       "size": 106529249
     },
     {
       "path": "Create Encased-1.21.1-1.10.0.jar",
-      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/b73c06a727d8ab0c940a3e5daf90891d4d15f2b3acee9509c7534ec5a3286b33--Create%20Encased-1.21.1-1.10.0.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/b73c06a727d8ab0c940a3e5daf90891d4d15f2b3acee9509c7534ec5a3286b33--Create.Encased-1.21.1-1.10.0.jar",
       "sha256": "b73c06a727d8ab0c940a3e5daf90891d4d15f2b3acee9509c7534ec5a3286b33",
       "size": 3392710
     },
@@ -93,7 +93,7 @@
     },
     {
       "path": "CreateNumismatics-1.1.0%2Bneoforge-mc1.21.1.jar",
-      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/d33a33b46f923462ae6806a024851afaefa473ced0e95bf405f8ebc13abce767--CreateNumismatics-1.1.0%252Bneoforge-mc1.21.1.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/d33a33b46f923462ae6806a024851afaefa473ced0e95bf405f8ebc13abce767--CreateNumismatics-1.1.0.2Bneoforge-mc1.21.1.jar",
       "sha256": "d33a33b46f923462ae6806a024851afaefa473ced0e95bf405f8ebc13abce767",
       "size": 1894517
     },
@@ -111,7 +111,7 @@
     },
     {
       "path": "dragonlib-3.0.29%2Bmc1.21.1-neoforge.jar",
-      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/33a81190f76c9cbacced6c22685e4ccc3a025940c41d3abc6d29f4a558915493--dragonlib-3.0.29%252Bmc1.21.1-neoforge.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/33a81190f76c9cbacced6c22685e4ccc3a025940c41d3abc6d29f4a558915493--dragonlib-3.0.29.2Bmc1.21.1-neoforge.jar",
       "sha256": "33a81190f76c9cbacced6c22685e4ccc3a025940c41d3abc6d29f4a558915493",
       "size": 2117194
     },
@@ -183,13 +183,13 @@
     },
     {
       "path": "Immersive Vehicles-1.21.1-24.0.0.jar",
-      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/1d2f7512604636265703b29fdf13d7f8ef2323694b6435f4392973da6e78d251--Immersive%20Vehicles-1.21.1-24.0.0.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/1d2f7512604636265703b29fdf13d7f8ef2323694b6435f4392973da6e78d251--Immersive.Vehicles-1.21.1-24.0.0.jar",
       "sha256": "1d2f7512604636265703b29fdf13d7f8ef2323694b6435f4392973da6e78d251",
       "size": 6131756
     },
     {
       "path": "interiors-0.6.1%20v3.jar",
-      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/d230a2960dcb0c3d5753bc1d4adb71c8c18c9491b8e3cfd4a6b56533dae7a2c6--interiors-0.6.1%2520v3.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/d230a2960dcb0c3d5753bc1d4adb71c8c18c9491b8e3cfd4a6b56533dae7a2c6--interiors-0.6.1.20v3.jar",
       "sha256": "d230a2960dcb0c3d5753bc1d4adb71c8c18c9491b8e3cfd4a6b56533dae7a2c6",
       "size": 471085
     },
@@ -267,13 +267,13 @@
     },
     {
       "path": "MTS%20Official%20Pack-1.21.1-V29.jar",
-      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/f82e67f6c0cf85f79c6b295ef874890e0dc4460204d7768a4a46354d87a0b5d8--MTS%2520Official%2520Pack-1.21.1-V29.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/f82e67f6c0cf85f79c6b295ef874890e0dc4460204d7768a4a46354d87a0b5d8--MTS.20Official.20Pack-1.21.1-V29.jar",
       "sha256": "f82e67f6c0cf85f79c6b295ef874890e0dc4460204d7768a4a46354d87a0b5d8",
       "size": 70999728
     },
     {
       "path": "New_Cars4.4(1.16-1.21-26.1)cut.jar",
-      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/e3ca5179305f3d019f93658b1ddac769000b42da94a3e886655b4d9fab5d4a3f--New_Cars4.4%281.16-1.21-26.1%29cut.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/e3ca5179305f3d019f93658b1ddac769000b42da94a3e886655b4d9fab5d4a3f--New_Cars4.4.1.16-1.21-26.1.cut.jar",
       "sha256": "e3ca5179305f3d019f93658b1ddac769000b42da94a3e886655b4d9fab5d4a3f",
       "size": 204022306
     },
@@ -285,7 +285,7 @@
     },
     {
       "path": "quantified%20api-omni-2.2.4.jar",
-      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/f3c71df7388f25e836ab99703fd641d5521e9f2092934e2033e0a005993363ae--quantified%2520api-omni-2.2.4.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/f3c71df7388f25e836ab99703fd641d5521e9f2092934e2033e0a005993363ae--quantified.20api-omni-2.2.4.jar",
       "sha256": "f3c71df7388f25e836ab99703fd641d5521e9f2092934e2033e0a005993363ae",
       "size": 9578100
     },
@@ -339,7 +339,7 @@
     },
     {
       "path": "trafficcraft-neoforge-1.21.1-beta-1.2.0%2B4.jar",
-      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/7f48066e104dbc074c2be128291b22a941861043b47a59418e2ff4209a40662a--trafficcraft-neoforge-1.21.1-beta-1.2.0%252B4.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/7f48066e104dbc074c2be128291b22a941861043b47a59418e2ff4209a40662a--trafficcraft-neoforge-1.21.1-beta-1.2.0.2B4.jar",
       "sha256": "7f48066e104dbc074c2be128291b22a941861043b47a59418e2ff4209a40662a",
       "size": 4854261
     },
@@ -350,4 +350,4 @@
       "size": 6222854
     }
   ]
-}
+}\n
