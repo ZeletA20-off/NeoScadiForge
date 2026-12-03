@@ -27,12 +27,17 @@ jobs:
           python-version: "3.12"
 
       - name: Download ZIP, calculate hashes, and prepare manifest
+        env:
+          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p modpack release-assets
           curl --fail --location --retry 5 --retry-delay 3 \
-            "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/v1.1/NeoScadi.zip" \
+            -H "Accept: application/octet-stream" \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            "https://api.github.com/repos/ZeletA20-off/NeoScadiForge/releases/assets/817841877" \
             --output /tmp/NeoScadi.zip
           python - <<'PY'
           import hashlib
@@ -43,6 +48,8 @@ jobs:
           from urllib.parse import quote
 
           archive = Path("/tmp/NeoScadi.zip")
+          if not zipfile.is_zipfile(archive):
+              raise SystemExit("GitHub API не вернул ZIP-архив; прерываю публикацию.")
           manifest_path = Path("modpack/manifest.json")
           assets_dir = Path("release-assets")
           assets_dir.mkdir(parents=True, exist_ok=True)
