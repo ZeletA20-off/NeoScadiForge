@@ -1,0 +1,168 @@
+name: Split NeoScadi modpack into individual downloads
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/split-modpack.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  split-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Prepare Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download ZIP, calculate hashes, and prepare manifest
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p modpack release-assets
+          curl --fail --location --retry 5 --retry-delay 3 \
+            "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/v1.1/NeoScadi.zip" \
+            --output /tmp/NeoScadi.zip
+          python - <<'PY'
+          import hashlib
+          import json
+          import shutil
+          import zipfile
+          from pathlib import Path, PurePosixPath
+          from urllib.parse import quote
+
+          archive = Path("/tmp/NeoScadi.zip")
+          manifest_path = Path("modpack/manifest.json")
+          assets_dir = Path("release-assets")
+          assets_dir.mkdir(parents=True, exist_ok=True)
+
+          previous = {}
+          if manifest_path.is_file():
+              try:
+                  old = json.loads(manifest_path.read_text(encoding="utf-8"))
+                  previous = {
+                      str(item["path"]).lower(): str(item["sha256"]).lower()
+                      for item in old.get("files", [])
+                      if isinstance(item, dict) and item.get("path") and item.get("sha256")
+                  }
+              except Exception as exc:
+                  raise SystemExit(f"Существующий manifest.json повреждён: {exc}")
+
+          for item in assets_dir.iterdir():
+              if item.is_file():
+                  item.unlink()
+
+          files = []
+          changed_assets = {}
+          seen_paths = set()
+
+          with zipfile.ZipFile(archive) as zf:
+              candidates = []
+              for info in zf.infolist():
+                  if info.is_dir():
+                      continue
+                  raw = info.filename.replace("\\", "/")
+                  parts = [part for part in raw.split("/") if part not in ("", ".")]
+                  if not parts or raw.startswith("/") or ".." in parts:
+                      continue
+                  mods_positions = [i for i, part in enumerate(parts) if part.lower() == "mods"]
+                  if not mods_positions:
+                      continue
+                  relative = "/".join(parts[mods_positions[0] + 1:])
+                  if not relative or not relative.lower().endswith(".jar"):
+                      continue
+                  candidates.append((info, relative))
+
+              if not candidates:
+                  jar_examples = [i.filename for i in zf.infolist() if i.filename.lower().endswith(".jar")][:20]
+                  raise SystemExit(
+                      "В архиве не найдены JAR внутри папки mods/. "
+                      f"Примеры путей JAR: {jar_examples}"
+                  )
+
+              for info, relative in sorted(candidates, key=lambda pair: pair[1].lower()):
+                  key = relative.lower()
+                  if key in seen_paths:
+                      raise SystemExit(f"Повторяющийся путь мода в ZIP: {relative}")
+                  seen_paths.add(key)
+
+                  digest = hashlib.sha256()
+                  with zf.open(info, "r") as source:
+                      for chunk in iter(lambda: source.read(1024 * 1024), b""):
+                          digest.update(chunk)
+                  sha = digest.hexdigest()
+                  asset_name = f"{sha}--{PurePosixPath(relative).name}"
+                  url = (
+                      "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/"
+                      f"scadicat-mods/{quote(asset_name, safe='')}"
+                  )
+                  files.append({
+                      "path": relative,
+                      "url": url,
+                      "sha256": sha,
+                      "size": info.file_size,
+                  })
+
+                  if previous.get(key) != sha and asset_name not in changed_assets:
+                      destination = assets_dir / asset_name
+                      with zf.open(info, "r") as source, destination.open("wb") as target:
+                          shutil.copyfileobj(source, target, length=1024 * 1024)
+                      changed_assets[asset_name] = destination
+
+          if not files:
+              raise SystemExit("Список модов пуст; manifest.json не будет опубликован.")
+
+          manifest = {"schema": 1, "files": files}
+          manifest_path.parent.mkdir(parents=True, exist_ok=True)
+          manifest_path.write_text(
+              json.dumps(manifest, ensure_ascii=False, indent=2) + "\\n",
+              encoding="utf-8",
+          )
+
+          print(f"Всего модов в manifest: {len(files)}")
+          print(f"Новых или изменённых JAR для Release: {len(changed_assets)}")
+          print(f"Размер исходного ZIP: {archive.stat().st_size:,} байт")
+          PY
+
+      - name: Create public release and upload changed mod JAR files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          TAG="scadicat-mods"
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" \
+              --title "Scadicat individual mods" \
+              --notes "Individual JAR files used by Scadicat Launcher. The manifest is stored at modpack/manifest.json."
+          fi
+          if compgen -G "release-assets/*" > /dev/null; then
+            gh release upload "$TAG" release-assets/* --clobber
+          else
+            echo "Нет новых JAR-файлов для загрузки; существующие assets остаются без изменений."
+          fi
+
+      - name: Publish manifest to main
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add modpack/manifest.json
+          if git diff --cached --quiet; then
+            echo "manifest.json не изменился."
+          else
+            git commit -m "Publish individual mod download manifest"
+            git push
+          fi
