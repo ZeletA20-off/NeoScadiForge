@@ -1,0 +1,353 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "aeroworks-1.5.0.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/7e9745569a75eb613a9f75c9308aa2c806d3f0fab3a272d98647a13d3fa41641--aeroworks-1.5.0.jar",
+      "sha256": "7e9745569a75eb613a9f75c9308aa2c806d3f0fab3a272d98647a13d3fa41641",
+      "size": 790152
+    },
+    {
+      "path": "architectury-13.0.11-neoforge.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb--architectury-13.0.11-neoforge.jar",
+      "sha256": "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb",
+      "size": 584734
+    },
+    {
+      "path": "bettervillage-neoforge-1.21.1-3.3.1.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/d2b5cbad0070c977f5b5be973219481e9d0f56224eedca9c874be7c655890a3b--bettervillage-neoforge-1.21.1-3.3.1.jar",
+      "sha256": "d2b5cbad0070c977f5b5be973219481e9d0f56224eedca9c874be7c655890a3b",
+      "size": 2429558
+    },
+    {
+      "path": "blockui-1.0.212-1.21.1-snapshot.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/35f44cb349edb1d55d2a530e07705fe088b1695d1854355cbb12236b26f4311e--blockui-1.0.212-1.21.1-snapshot.jar",
+      "sha256": "35f44cb349edb1d55d2a530e07705fe088b1695d1854355cbb12236b26f4311e",
+      "size": 468142
+    },
+    {
+      "path": "bunnyhop-neoforge-1.21.1-1.0.0-neoforge-1.21.1.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/c6e1510505dc39d3c9d204f241457cfd90590ed82a4dd260f5657b1a7f3feadf--bunnyhop-neoforge-1.21.1-1.0.0-neoforge-1.21.1.jar",
+      "sha256": "c6e1510505dc39d3c9d204f241457cfd90590ed82a4dd260f5657b1a7f3feadf",
+      "size": 44010
+    },
+    {
+      "path": "carryon-neoforge-1.21.1-2.2.6.13.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/d4f9576b6593db9486a89d35c1d84c31ee89141d99dbae2aa470350ab53c4e09--carryon-neoforge-1.21.1-2.2.6.13.jar",
+      "sha256": "d4f9576b6593db9486a89d35c1d84c31ee89141d99dbae2aa470350ab53c4e09",
+      "size": 361486
+    },
+    {
+      "path": "copycats-3.0.9%2Bmc.1.21.1-neoforge.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/d1efdd8688af6603dff9425299ac4547ef56a7d5cfee757716ead7853276694e--copycats-3.0.9%252Bmc.1.21.1-neoforge.jar",
+      "sha256": "d1efdd8688af6603dff9425299ac4547ef56a7d5cfee757716ead7853276694e",
+      "size": 1799381
+    },
+    {
+      "path": "Craftspeed%201.7.5%20(1.16%2B).jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/4394d19552885be93e9d82c1cb3400d3c01ae020c087bace1d443060c3176613--Craftspeed%25201.7.5%2520%281.16%252B%29.jar",
+      "sha256": "4394d19552885be93e9d82c1cb3400d3c01ae020c087bace1d443060c3176613",
+      "size": 106529249
+    },
+    {
+      "path": "Create Encased-1.21.1-1.10.0.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/b73c06a727d8ab0c940a3e5daf90891d4d15f2b3acee9509c7534ec5a3286b33--Create%20Encased-1.21.1-1.10.0.jar",
+      "sha256": "b73c06a727d8ab0c940a3e5daf90891d4d15f2b3acee9509c7534ec5a3286b33",
+      "size": 3392710
+    },
+    {
+      "path": "create-1.21.1-6.0.10.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a--create-1.21.1-6.0.10.jar",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+      "size": 19123767
+    },
+    {
+      "path": "create-aeronautics-bundled-1.21.1-1.3.2.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e--create-aeronautics-bundled-1.21.1-1.3.2.jar",
+      "sha256": "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e",
+      "size": 33123131
+    },
+    {
+      "path": "create-confectionery1.21.1_v1.1.3b.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/1a5022528f5c06bf2cdd39c71169c90cd61e80c3f44879c747a7debd63e25a96--create-confectionery1.21.1_v1.1.3b.jar",
+      "sha256": "1a5022528f5c06bf2cdd39c71169c90cd61e80c3f44879c747a7debd63e25a96",
+      "size": 2127265
+    },
+    {
+      "path": "create_tweaked_controllers-1.21.1-1.2.7.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/eda56263fabfcf4064dbaa8950a7f469775d4457dc807ee84ba29169690fda34--create_tweaked_controllers-1.21.1-1.2.7.jar",
+      "sha256": "eda56263fabfcf4064dbaa8950a7f469775d4457dc807ee84ba29169690fda34",
+      "size": 303343
+    },
+    {
+      "path": "createdeco-2.1.3.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/edacf1ad0bd6b9f1667d711650dc0cde604356d91caca7ca1ec428c2f9400c6e--createdeco-2.1.3.jar",
+      "sha256": "edacf1ad0bd6b9f1667d711650dc0cde604356d91caca7ca1ec428c2f9400c6e",
+      "size": 3328498
+    },
+    {
+      "path": "createfood-neoforge-1.21.1-3.0.0.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/184514e927f5c5e1dbf85963581f854702f1595b01460aaf0a99b731c07b2f7b--createfood-neoforge-1.21.1-3.0.0.jar",
+      "sha256": "184514e927f5c5e1dbf85963581f854702f1595b01460aaf0a99b731c07b2f7b",
+      "size": 11968172
+    },
+    {
+      "path": "CreateNumismatics-1.1.0%2Bneoforge-mc1.21.1.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/d33a33b46f923462ae6806a024851afaefa473ced0e95bf405f8ebc13abce767--CreateNumismatics-1.1.0%252Bneoforge-mc1.21.1.jar",
+      "sha256": "d33a33b46f923462ae6806a024851afaefa473ced0e95bf405f8ebc13abce767",
+      "size": 1894517
+    },
+    {
+      "path": "createunlimited-0.7.1.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/dd785e26646943bdb90a935057b851fee637c180eb4ecc5346d1c4769ba141e4--createunlimited-0.7.1.jar",
+      "sha256": "dd785e26646943bdb90a935057b851fee637c180eb4ecc5346d1c4769ba141e4",
+      "size": 318949
+    },
+    {
+      "path": "domum-ornamentum-1.0.236-snapshot-main.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/fcf875b183f9096b868b527837dfb677e397a11510cec79bdb01c7268b918f27--domum-ornamentum-1.0.236-snapshot-main.jar",
+      "sha256": "fcf875b183f9096b868b527837dfb677e397a11510cec79bdb01c7268b918f27",
+      "size": 1151579
+    },
+    {
+      "path": "dragonlib-3.0.29%2Bmc1.21.1-neoforge.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/33a81190f76c9cbacced6c22685e4ccc3a025940c41d3abc6d29f4a558915493--dragonlib-3.0.29%252Bmc1.21.1-neoforge.jar",
+      "sha256": "33a81190f76c9cbacced6c22685e4ccc3a025940c41d3abc6d29f4a558915493",
+      "size": 2117194
+    },
+    {
+      "path": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/78cb67c9faeff5d1cb4da48d41e48ecc47baddaaec0f792e6edc8207aee0ab8e--dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
+      "sha256": "78cb67c9faeff5d1cb4da48d41e48ecc47baddaaec0f792e6edc8207aee0ab8e",
+      "size": 220193
+    },
+    {
+      "path": "entityculling-neoforge-1.12.1-mc1.21.1.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/8867487645142a01b5a6de3f7b984af8d0c516daa9a7aa83c4f6916adccd4eca--entityculling-neoforge-1.12.1-mc1.21.1.jar",
+      "sha256": "8867487645142a01b5a6de3f7b984af8d0c516daa9a7aa83c4f6916adccd4eca",
+      "size": 1523607
+    },
+    {
+      "path": "escalated-1.3.2-mc.1.21.1.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/c25ee54ebec01dcf5d471853f862391e3636c185daa88dba519d66326d60b1be--escalated-1.3.2-mc.1.21.1.jar",
+      "sha256": "c25ee54ebec01dcf5d471853f862391e3636c185daa88dba519d66326d60b1be",
+      "size": 512624
+    },
+    {
+      "path": "FarmersDelight-1.21.1-1.3.4.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c--FarmersDelight-1.21.1-1.3.4.jar",
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
+      "size": 3160490
+    },
+    {
+      "path": "fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/f849ddf7a3eb39b58d5ad8abc96673130685017f0990620522f4f2a07cf40c55--fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar",
+      "sha256": "f849ddf7a3eb39b58d5ad8abc96673130685017f0990620522f4f2a07cf40c55",
+      "size": 10414
+    },
+    {
+      "path": "ferritecore-7.0.3-neoforge.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8--ferritecore-7.0.3-neoforge.jar",
+      "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+      "size": 121559
+    },
+    {
+      "path": "framework-neoforge-1.21.1-0.13.11.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/429ea90a162d7c25c1463ee60979e4d7b1ddb525d9384a3a2a2f45d70bda03f5--framework-neoforge-1.21.1-0.13.11.jar",
+      "sha256": "429ea90a162d7c25c1463ee60979e4d7b1ddb525d9384a3a2a2f45d70bda03f5",
+      "size": 387334
+    },
+    {
+      "path": "groxsvillagers-2.0-Neo-1.21.1.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/563fed73e61df15e48a07fc11d4684a51a20b8e1d5fd5739e93601f5f6de2bc3--groxsvillagers-2.0-Neo-1.21.1.jar",
+      "sha256": "563fed73e61df15e48a07fc11d4684a51a20b8e1d5fd5739e93601f5f6de2bc3",
+      "size": 481119
+    },
+    {
+      "path": "gtcraft-2.1.2.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/c42284f270c0f955be2112292205e8d9758f9efe28fd73d98dfee8b19037f74f--gtcraft-2.1.2.jar",
+      "sha256": "c42284f270c0f955be2112292205e8d9758f9efe28fd73d98dfee8b19037f74f",
+      "size": 52530810
+    },
+    {
+      "path": "hole_filler_mod_1.3.0-neoforge-mc_1.21.1.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/eecf4be6384cf5710a87acc7f5d2fd9dc00f82ce3f555a03b976473aa0dec92a--hole_filler_mod_1.3.0-neoforge-mc_1.21.1.jar",
+      "sha256": "eecf4be6384cf5710a87acc7f5d2fd9dc00f82ce3f555a03b976473aa0dec92a",
+      "size": 363627
+    },
+    {
+      "path": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702--ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
+      "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702",
+      "size": 368896
+    },
+    {
+      "path": "Immersive Vehicles-1.21.1-24.0.0.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/1d2f7512604636265703b29fdf13d7f8ef2323694b6435f4392973da6e78d251--Immersive%20Vehicles-1.21.1-24.0.0.jar",
+      "sha256": "1d2f7512604636265703b29fdf13d7f8ef2323694b6435f4392973da6e78d251",
+      "size": 6131756
+    },
+    {
+      "path": "interiors-0.6.1%20v3.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/d230a2960dcb0c3d5753bc1d4adb71c8c18c9491b8e3cfd4a6b56533dae7a2c6--interiors-0.6.1%2520v3.jar",
+      "sha256": "d230a2960dcb0c3d5753bc1d4adb71c8c18c9491b8e3cfd4a6b56533dae7a2c6",
+      "size": 471085
+    },
+    {
+      "path": "jei-1.21.1-neoforge-19.69.0.457.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/5f09d199dba1265e131ef1672597ea07857220e4cc2ff1dc754e8bd0e6378925--jei-1.21.1-neoforge-19.69.0.457.jar",
+      "sha256": "5f09d199dba1265e131ef1672597ea07857220e4cc2ff1dc754e8bd0e6378925",
+      "size": 7350892
+    },
+    {
+      "path": "journeymap-neoforge-1.21.1-6.0.9.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/9bd7734542233d5281750572f17a9258449e826650c081e9a67dc426262c2fde--journeymap-neoforge-1.21.1-6.0.9.jar",
+      "sha256": "9bd7734542233d5281750572f17a9258449e826650c081e9a67dc426262c2fde",
+      "size": 4320499
+    },
+    {
+      "path": "kotlinforforge-5.12.0-all.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/095aed94f21b4e55895b21ea957750ae3ab829fbcfc6d3c66a3489f5f1128d46--kotlinforforge-5.12.0-all.jar",
+      "sha256": "095aed94f21b4e55895b21ea957750ae3ab829fbcfc6d3c66a3489f5f1128d46",
+      "size": 7279276
+    },
+    {
+      "path": "libraryferret-neoforge-1.21.1-4.0.0.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/b0e9aed25266ad91e66bda1067c0d5cd531c0853af2ade17d70f972751e74f63--libraryferret-neoforge-1.21.1-4.0.0.jar",
+      "sha256": "b0e9aed25266ad91e66bda1067c0d5cd531c0853af2ade17d70f972751e74f63",
+      "size": 139416
+    },
+    {
+      "path": "locks_reforged-neoforge-1.21.1-1.7.5.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/f7fac9966163e46d8e923ab60f5d120c5bbb65d6dc6cd0489c0a0c2adb3c663e--locks_reforged-neoforge-1.21.1-1.7.5.jar",
+      "sha256": "f7fac9966163e46d8e923ab60f5d120c5bbb65d6dc6cd0489c0a0c2adb3c663e",
+      "size": 760911
+    },
+    {
+      "path": "malisisdoorsreborn-neoforge-1.21.1-1.0.5.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/0d9a8b05a779a426cbac2a39bff6ab9b44d1aa4216f42ef943fd34ebb0f52ebb--malisisdoorsreborn-neoforge-1.21.1-1.0.5.jar",
+      "sha256": "0d9a8b05a779a426cbac2a39bff6ab9b44d1aa4216f42ef943fd34ebb0f52ebb",
+      "size": 2579064
+    },
+    {
+      "path": "ManyIdeasCore-1.21.1-3.1.0.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/30140b39a332f556aceecdc6879a794e2bef3d45ef68da5c9adeaed4b3601dd3--ManyIdeasCore-1.21.1-3.1.0.jar",
+      "sha256": "30140b39a332f556aceecdc6879a794e2bef3d45ef68da5c9adeaed4b3601dd3",
+      "size": 933112
+    },
+    {
+      "path": "ManyIdeasDoors-1.21.1-2.0.2.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/901625ece5bb2212b757be7d69589f157650f980661bcebec4b638c870247768--ManyIdeasDoors-1.21.1-2.0.2.jar",
+      "sha256": "901625ece5bb2212b757be7d69589f157650f980661bcebec4b638c870247768",
+      "size": 3386453
+    },
+    {
+      "path": "mezz_config-1.21.1-neoforge-0.6.8-standalone.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/182ad8ad757175b49d573512c8fac624ee526e8138e24b36f677b0f6466e20cb--mezz_config-1.21.1-neoforge-0.6.8-standalone.jar",
+      "sha256": "182ad8ad757175b49d573512c8fac624ee526e8138e24b36f677b0f6466e20cb",
+      "size": 327173
+    },
+    {
+      "path": "millida-mod-neoforge-1.21.1-0.2.51.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/32cdf6176dfe3be7ff25a587c1a8708ae48ccbeae3d80d8cd05a747eaf16c9e4--millida-mod-neoforge-1.21.1-0.2.51.jar",
+      "sha256": "32cdf6176dfe3be7ff25a587c1a8708ae48ccbeae3d80d8cd05a747eaf16c9e4",
+      "size": 7370149
+    },
+    {
+      "path": "modernfix-neoforge-5.27.27+mc1.21.1.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b--modernfix-neoforge-5.27.27%2Bmc1.21.1.jar",
+      "sha256": "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b",
+      "size": 614138
+    },
+    {
+      "path": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b--MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
+      "size": 73938
+    },
+    {
+      "path": "MTS%20Official%20Pack-1.21.1-V29.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/f82e67f6c0cf85f79c6b295ef874890e0dc4460204d7768a4a46354d87a0b5d8--MTS%2520Official%2520Pack-1.21.1-V29.jar",
+      "sha256": "f82e67f6c0cf85f79c6b295ef874890e0dc4460204d7768a4a46354d87a0b5d8",
+      "size": 70999728
+    },
+    {
+      "path": "New_Cars4.4(1.16-1.21-26.1)cut.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/e3ca5179305f3d019f93658b1ddac769000b42da94a3e886655b4d9fab5d4a3f--New_Cars4.4%281.16-1.21-26.1%29cut.jar",
+      "sha256": "e3ca5179305f3d019f93658b1ddac769000b42da94a3e886655b4d9fab5d4a3f",
+      "size": 204022306
+    },
+    {
+      "path": "punchy-2.8g-neoforge-1.21.1.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/13cc051fc6fecb4b680541702ab485520a37f9f9c26e682d6ffd1eb8bda547d9--punchy-2.8g-neoforge-1.21.1.jar",
+      "sha256": "13cc051fc6fecb4b680541702ab485520a37f9f9c26e682d6ffd1eb8bda547d9",
+      "size": 2056747
+    },
+    {
+      "path": "quantified%20api-omni-2.2.4.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/f3c71df7388f25e836ab99703fd641d5521e9f2092934e2033e0a005993363ae--quantified%2520api-omni-2.2.4.jar",
+      "sha256": "f3c71df7388f25e836ab99703fd641d5521e9f2092934e2033e0a005993363ae",
+      "size": 9578100
+    },
+    {
+      "path": "RecipesLibrary-1.21.1-4.0.2.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/0fe4077207d60e29ce8bfecaa5fac96e1446a40830fb2bff964aea3b7976917d--RecipesLibrary-1.21.1-4.0.2.jar",
+      "sha256": "0fe4077207d60e29ce8bfecaa5fac96e1446a40830fb2bff964aea3b7976917d",
+      "size": 57543
+    },
+    {
+      "path": "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/953a7840261eb79959769a97caa60cba2ee141700a4cbe208825268327136bdf--refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+      "sha256": "953a7840261eb79959769a97caa60cba2ee141700a4cbe208825268327136bdf",
+      "size": 7133477
+    },
+    {
+      "path": "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24--ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
+      "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24",
+      "size": 76369
+    },
+    {
+      "path": "sable-neoforge-1.21.1-2.0.6.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2--sable-neoforge-1.21.1-2.0.6.jar",
+      "sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+      "size": 12986135
+    },
+    {
+      "path": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d--sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
+      "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d",
+      "size": 1292934
+    },
+    {
+      "path": "tacz-neoforge-1.21.1-1.1.8-hotfix-r7.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/fa3a09f15265a4065a566960a8deab315f6c601a5f9a542840b362d455dd5470--tacz-neoforge-1.21.1-1.1.8-hotfix-r7.jar",
+      "sha256": "fa3a09f15265a4065a566960a8deab315f6c601a5f9a542840b362d455dd5470",
+      "size": 57247579
+    },
+    {
+      "path": "taczaccel-omni-1.3.3.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/da8d3976eaf441286ab27a7ba92058a304be228518ac84f5d39f193a8885d2f8--taczaccel-omni-1.3.3.jar",
+      "sha256": "da8d3976eaf441286ab27a7ba92058a304be228518ac84f5d39f193a8885d2f8",
+      "size": 841991
+    },
+    {
+      "path": "tfmg-1.2.2.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/31829296de219302dd5678e310b22767a455cf582fcc40e48c0b7c6c2b426bdd--tfmg-1.2.2.jar",
+      "sha256": "31829296de219302dd5678e310b22767a455cf582fcc40e48c0b7c6c2b426bdd",
+      "size": 4986234
+    },
+    {
+      "path": "trafficcraft-neoforge-1.21.1-beta-1.2.0%2B4.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/7f48066e104dbc074c2be128291b22a941861043b47a59418e2ff4209a40662a--trafficcraft-neoforge-1.21.1-beta-1.2.0%252B4.jar",
+      "sha256": "7f48066e104dbc074c2be128291b22a941861043b47a59418e2ff4209a40662a",
+      "size": 4854261
+    },
+    {
+      "path": "worldedit-mod-7.3.8.jar",
+      "url": "https://github.com/ZeletA20-off/NeoScadiForge/releases/download/scadicat-mods/5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca--worldedit-mod-7.3.8.jar",
+      "sha256": "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca",
+      "size": 6222854
+    }
+  ]
+}
